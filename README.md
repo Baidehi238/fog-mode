@@ -48,3 +48,8 @@ npm install
 
 # 3. Start the dev server
 npm run dev
+```
+👩‍💻 Author
+Baidehi Urmaliya (@Baidehi238)
+
+Built solo for WeMakeDevs × AWS Winter Hacks 2026
